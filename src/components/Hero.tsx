@@ -47,7 +47,7 @@ export function Hero() {
                   Hire Me
                 </a>
                 <a
-                  href="/resume.pdf"
+                  href="./resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   download="Hareesh_S_B_Resume.pdf"
@@ -73,7 +73,7 @@ export function Hero() {
                 transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
               >
                 <div className="hexagon-inner">
-                  <img src="/profile.jpg" alt="Hareesh S B" className="w-full h-full object-cover transition-transform duration-500 hover:scale-110" />
+                  <img src="./profile.jpg" alt="Hareesh S B" className="w-full h-full object-cover transition-transform duration-500 hover:scale-110" />
                 </div>
               </motion.div>
               
