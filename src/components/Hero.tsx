@@ -22,8 +22,10 @@ export function Hero() {
               <div className="mt-4 text-xl sm:text-2xl md:text-3xl font-semibold text-text-gray h-[40px] md:h-[60px]">
                 <TypeAnimation
                   sequence={[
+                    'Frontend Developer',
+                    2000,
                     'MERN Full Stack Developer',
-                    3000,
+                    2000,
                   ]}
                   wrapper="span"
                   speed={50}

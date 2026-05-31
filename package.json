@@ -7,11 +7,13 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
-    "@tsparticles/react": "^4.0.5",
-    "@tsparticles/slim": "^4.0.5",
+    "@tsparticles/react": "^4.1.1",
+    "@tsparticles/slim": "^4.1.1",
     "@types/aos": "^3.0.8",
     "aos": "^2.3.4",
     "framer-motion": "^12.40.0",

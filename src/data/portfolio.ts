@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Hareesh S B',
-  title: 'MERN Full Stack Developer',
-  headline: 'MERN Full Stack Developer · Python & ML',
+  title: 'Frontend & MERN Full Stack Developer',
+  headline: 'Frontend & MERN Full Stack Developer · Python & ML',
   tagline:
     'I deliver production-ready web applications and intelligent systems — combining MERN stack, Python, machine learning, and SQL to solve real business problems.',
   email: 'harshachar18@gmail.com',
@@ -45,7 +45,7 @@ export const valueProps = [
 ]
 
 export const about = {
-  bio: `MERN Full Stack Developer with strong foundations in Core Java, Python, and SQL. I build end-to-end applications — from responsive web interfaces to ML-backed backends — and have delivered two complete projects spanning social impact (charity donations) and health technology (food edibility detection).`,
+  bio: `Frontend & MERN Full Stack Developer with strong foundations in Core Java, Python, and SQL. I build end-to-end applications — from responsive web interfaces to ML-backed backends — and have delivered two complete projects spanning social impact (charity donations) and health technology (food edibility detection).`,
   strengths: [
     'MERN stack development (MongoDB, Express, React, Node.js)',
     'Python & Machine Learning integration',
@@ -159,6 +159,25 @@ export const projects = [
     featured: true,
     icon: 'chat' as const,
     accent: 'from-cyan-500/15 via-blue-500/8 to-indigo-600/5',
+  },
+  {
+    id: 'job-portal',
+    title: 'Job Portal Application',
+    shortTitle: 'Job Portal',
+    category: 'Employment · Full Stack',
+    description:
+      'A comprehensive job portal platform connecting job seekers with employers, featuring advanced job search, application tracking, and user profiles.',
+    outcomes: [
+      'Built a robust RESTful API using Node.js and Express for scalable job data management',
+      'Implemented secure user authentication with role-based access for recruiters and candidates',
+      'Created a responsive, interactive frontend using React and modern CSS frameworks',
+    ],
+    tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Tailwind CSS'],
+    link: '#',
+    github: 'https://github.com/harshachar18-cell',
+    featured: true,
+    icon: 'briefcase' as const,
+    accent: 'from-blue-500/15 via-cyan-500/8 to-purple-600/5',
   },
 ]
 
