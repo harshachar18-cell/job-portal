@@ -8,10 +8,10 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "predeploy": "npm run build"
   },
   "dependencies": {
+    "@tsparticles/engine": "^4.1.1",
     "@tsparticles/react": "^4.1.1",
     "@tsparticles/slim": "^4.1.1",
     "@types/aos": "^3.0.8",
