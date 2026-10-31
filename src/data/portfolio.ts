@@ -104,44 +104,6 @@ export const mernStack = ['MongoDB', 'Express.js', 'React.js', 'Node.js']
 
 export const projects = [
   {
-    id: 'charity-donation',
-    title: 'Charity Donation System',
-    shortTitle: 'Charity',
-    category: 'Social Impact · FinTech',
-    description:
-      'End-to-end donation platform connecting donors with charitable causes, designed for clarity, trust, and ease of use.',
-    outcomes: [
-      'ML-powered backend for smarter donation insights and data-driven decisions',
-      'Responsive frontend built with HTML, CSS, and JavaScript for broad accessibility',
-      'Python integration for scalable server-side logic',
-    ],
-    tags: ['Python', 'Machine Learning', 'HTML5', 'CSS3', 'JavaScript'],
-    link: '#',
-    github: 'https://github.com/harshachar18-cell',
-    featured: true,
-    icon: 'charity' as const,
-    accent: 'from-indigo-500/15 via-cyan-500/8 to-blue-600/5',
-  },
-  {
-    id: 'edibility-detection',
-    title: 'Smart Identification & Edibility Detection',
-    shortTitle: 'Edibility',
-    category: 'Health Tech · Computer Vision',
-    description:
-      'AI-driven system that identifies fruits and vegetables, assesses edibility, and recommends safe consumption — supporting healthier lifestyle choices.',
-    outcomes: [
-      'Computer vision for accurate fruit and vegetable identification',
-      'Edibility detection to flag unsafe or spoiled produce',
-      'Personalized consumption advice for healthier dietary decisions',
-    ],
-    tags: ['Python', 'Machine Learning', 'Computer Vision', 'Health Tech'],
-    link: '#',
-    github: 'https://github.com/harshachar18-cell',
-    featured: true,
-    icon: 'health' as const,
-    accent: 'from-emerald-500/15 via-cyan-500/8 to-teal-600/5',
-  },
-  {
     id: 'snappy-chat',
     title: 'Snappy - Chat Application',
     shortTitle: 'Snappy',
@@ -160,29 +122,25 @@ export const projects = [
     icon: 'chat' as const,
     accent: 'from-cyan-500/15 via-blue-500/8 to-indigo-600/5',
   },
+]
+
+export const experience = [
   {
-    id: 'job-portal',
-    title: 'Job Portal Application',
-    shortTitle: 'Job Portal',
-    category: 'Employment · Full Stack',
-    description:
-      'A comprehensive job portal platform connecting job seekers with employers, featuring advanced job search, application tracking, and user profiles.',
-    outcomes: [
-      'Built a robust RESTful API using Node.js and Express for scalable job data management',
-      'Implemented secure user authentication with role-based access for recruiters and candidates',
-      'Created a responsive, interactive frontend using React and modern CSS frameworks',
-    ],
-    tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Tailwind CSS'],
-    link: '#',
-    github: 'https://github.com/harshachar18-cell',
-    featured: true,
-    icon: 'briefcase' as const,
-    accent: 'from-blue-500/15 via-cyan-500/8 to-purple-600/5',
-  },
+    role: 'Frontend Development Trainee',
+    company: 'JSpiders',
+    location: 'Bengaluru Onsite',
+    period: 'Jan 2026 (Ongoing)',
+    highlights: [
+      'Enhanced proficiency in HTML, CSS, JavaScript, and React.js through hands-on training and real-world project development.',
+      'Built responsive and interactive web applications with a focus on clean UI and user experience.',
+      'Developed reusable React components and strengthened problem-solving, debugging, and frontend development.'
+    ]
+  }
 ]
 
 export const navLinks = [
   { label: 'About', href: '#about' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
